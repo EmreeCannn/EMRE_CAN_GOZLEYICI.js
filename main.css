@@ -1,0 +1,14 @@
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: sa;
+  display: flex;
+  align-items: center;   /* dikey ortala */
+  justify-content: center; /* yatay ortala */
+  background: #f9f9f9;   /* istersen arka plan rengi */
+}

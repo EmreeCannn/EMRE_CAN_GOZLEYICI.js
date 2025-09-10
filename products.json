@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "brand": "HelloBaby",
+        "name": " Yenidoğan 6lı Ağız Mendili 24x24cm Unisex ",
+        "url": "https://www.e-bebek.com/hellobaby-yenidogan-6li-agiz-mendili-24x24cm-unisex-p-24ghlbumnd007001",
+        "img": "https://cdn05.e-bebek.com/mnresize/300/300/media/p/organik-6li-agiz-mendili-24x24-cm_8682766103779_01.jpg",
+        "price": 89.99,
+        "original_price": 89.99
+    },
+    {
+        "id": 2,
+        "brand": "HelloBaby",
+        "name": " Unisex Beyaz Body Ribana Kumaş Çıtçıtlı Zıbın Zarf Yaka Kısa Kol",
+        "url": "https://www.e-bebek.com/hellobaby-unisex-beyaz-body-ribana-kumas-citcitli-zibin-zarf-yaka-kisa-kol-beyaz-p-24ghlbubdy010002",
+        "img": "https://cdn05.e-bebek.com/mnresize/300/300/media/p/a_8682766438970_01.jpg",
+        "price": 69.99,
+        "original_price": 69.99
+    },
+    {
+        "id": 3,
+        "brand": "HelloBaby",
+        "name": "Unisex Beyaz Body Ribana Kumaş Çıtçıtlı Zıbın Bisiklet Yaka Atlet Kol",
+        "url": "https://www.e-bebek.com/hellobaby-unisex-beyaz-body-ribana-kumas-citcitli-zibin-bisiklet-yaka-atlet-kol-beyaz-p-24ghlbubdy002008",
+        "img": "https://cdn05.e-bebek.com/mnresize/300/300/media/p/abcdeefff_8682766439298_01.jpg",
+        "price": 69.99,
+        "original_price": 69.99
+    },
+    {
+        "id": 4,
+        "brand": "HelloBaby",
+        "name": "Yenidoğan Müslin Ağız Mendili Unisex",
+        "url": "https://www.e-bebek.com/hellobaby-yenidogan-muslin-agiz-mendili-unisex-p-24ghlbumnd003003",
+        "img": "https://cdn05.e-bebek.com/mnresize/300/300/media/p/yenidogan-muslin-agiz-mendili-unisex_8682766728736_01.jpg",
+        "price": 89.99,
+        "original_price": 89.99
+    },
+    {
+        "id": 5,
+        "brand": "Aziz Bebe",
+        "name": "Yenidoğan Süzene Nakışlı 5li Askı Hastane Çıkışı",
+        "url": "https://www.e-bebek.com/aziz-bebe-yenidogan-suzene-nakisli-5li-aski-hastane-cikisi-p-24yazzeset001001",
+        "img": "https://cdn05.e-bebek.com/mnresize/300/300/media/p/24y-little-life-yenidogan-suzene-nakisli-5li-aski-hastane-cikisi-erkek-bebek_8682766693195_01.jpg",
+        "price": 399.99,
+        "original_price": 479.99
+    },
+    {
+        "id": 6,
+        "brand": "HelloBaby",
+        "name": "Kız Bebek Sweatshirt Şardonlu Çiçek Desenli Bisiklet Yaka Uzun Kol",
+        "url": "https://www.e-bebek.com/hellobaby-kiz-bebek-sweatshirt-sardonlu-cicek-desenli-bisiklet-yaka-uzun-kol-desenli-p-24khlbkswt008004",
+        "img": "https://cdn05.e-bebek.com/mnresize/300/300/media/p/basic-az-sardonlu-cicek-desenli-sweatshirt-kiz-bebek_8682766731644_01.jpg",
+        "price": 99.99,
+        "original_price": 199.99
+    },
+    {
+        "id": 7,
+        "brand": "HelloBaby",
+        "name": "Unisex Beyaz Body Ribana Kumaş Çıtçıtlı Zıbın Bisiket Yaka İp Askılı",
+        "url": "https://www.e-bebek.com/hellobaby-unisex-beyaz-body-ribana-kumas-citcitli-zibin-bisiket-yaka-ip-askili-beyaz-p-24ghlbubdy009008",
+        "img": "https://cdn05.e-bebek.com/mnresize/300/300/media/p/a_8682766616361_01.jpg",
+        "price": 69.99,
+        "original_price": 69.99
+    },
+    {
+        "id": 8,
+        "brand": "Little Dreams",
+        "name": "Kız Müslin Battaniye Bebek",
+        "url": "https://www.e-bebek.com/little-dreams-kiz-muslin-battaniye-kiz-bebek-p-24kltlkmsl002001",
+        "img": "https://cdn05.e-bebek.com/mnresize/300/300/media/p/kiz-muslin-battaniye-kiz-bebek_8682766812732_01.jpg",
+        "price": 269.99,
+        "original_price": 169.99
+    }
+]
